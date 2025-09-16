@@ -1,0 +1,501 @@
+PatientID,Age,Gender,AdmissionDate,DischargeDate,Diagnosis,Outcome,ICU_Readmission,LOS,VentilatorDays,InfectionType
+PT0001,69,Male,5/13/2024,6/11/2024,Pneumonia,Survived,No,29,0,None
+PT0002,32,Male,8/6/2024,8/27/2024,Sepsis,Died,Yes,21,0,None
+PT0003,89,Female,6/16/2024,7/2/2024,Sepsis,Survived,No,16,4,None
+PT0004,78,Female,4/7/2024,5/5/2024,Sepsis,Survived,No,28,0,None
+PT0005,38,Male,9/24/2024,10/2/2024,MI,Survived,No,8,0,None
+PT0006,41,Female,8/24/2024,9/5/2024,Sepsis,Survived,No,12,0,None
+PT0007,20,Male,11/4/2024,11/25/2024,MI,Survived,No,21,0,None
+PT0008,39,Male,6/21/2024,7/8/2024,Pneumonia,Survived,No,17,0,None
+PT0009,70,Male,7/8/2024,7/13/2024,Pneumonia,Survived,No,5,0,None
+PT0010,19,Male,5/1/2024,5/8/2024,Sepsis,Survived,No,7,0,None
+PT0011,47,Male,2/15/2024,3/13/2024,MI,Survived,No,27,0,None
+PT0012,55,Male,3/4/2024,3/27/2024,MI,Survived,No,23,0,UTI
+PT0013,19,Male,5/9/2024,6/5/2024,Stroke,Survived,No,27,0,None
+PT0014,81,Female,11/5/2024,11/9/2024,Stroke,Survived,No,4,0,None
+PT0015,77,Female,12/28/2024,1/7/2025,COPD Exacerbation,Survived,No,10,0,None
+PT0016,38,Female,7/11/2024,8/9/2024,Pneumonia,Survived,No,29,1,Wound
+PT0017,50,Female,11/2/2024,11/13/2024,Sepsis,Survived,No,11,0,None
+PT0018,75,Male,6/29/2024,7/14/2024,Trauma,Survived,No,15,0,None
+PT0019,39,Male,10/18/2024,10/30/2024,MI,Survived,No,12,0,None
+PT0020,66,Female,10/8/2024,10/27/2024,Sepsis,Survived,No,19,0,None
+PT0021,76,Male,1/29/2024,2/21/2024,COVID-19,Survived,No,23,0,UTI
+PT0022,59,Female,5/28/2024,6/10/2024,COPD Exacerbation,Survived,No,13,3,None
+PT0023,77,Male,9/23/2024,10/17/2024,Sepsis,Survived,No,24,0,UTI
+PT0024,32,Female,10/22/2024,11/4/2024,MI,Survived,No,13,0,None
+PT0025,79,Male,1/11/2024,1/25/2024,MI,Survived,No,14,0,Wound
+PT0026,79,Female,6/12/2024,7/8/2024,Stroke,Died,No,26,10,None
+PT0027,64,Male,4/22/2024,5/6/2024,Sepsis,Survived,No,14,0,None
+PT0028,79,Female,7/5/2024,7/25/2024,Sepsis,Survived,No,20,0,None
+PT0029,68,Male,10/21/2024,11/17/2024,MI,Survived,No,27,9,Sepsis
+PT0030,72,Female,8/19/2024,9/8/2024,Stroke,Survived,No,20,0,None
+PT0031,81,Female,8/14/2024,9/7/2024,Trauma,Survived,No,24,10,None
+PT0032,20,Male,11/5/2024,11/20/2024,MI,Survived,No,15,0,None
+PT0033,68,Female,4/7/2024,4/12/2024,Pneumonia,Died,No,5,0,None
+PT0034,24,Female,2/24/2024,3/9/2024,MI,Survived,No,14,5,None
+PT0035,38,Male,4/20/2024,4/29/2024,Sepsis,Survived,No,9,7,None
+PT0036,56,Female,5/31/2024,6/30/2024,MI,Survived,No,30,0,None
+PT0037,35,Female,9/2/2024,9/26/2024,MI,Survived,No,24,0,UTI
+PT0038,21,Female,3/9/2024,3/31/2024,Sepsis,Survived,No,22,11,None
+PT0039,77,Male,11/7/2024,12/1/2024,Stroke,Survived,Yes,24,0,None
+PT0040,31,Male,10/15/2024,11/4/2024,Pneumonia,Survived,No,20,0,None
+PT0041,26,Female,9/6/2024,9/19/2024,Pneumonia,Survived,No,13,6,None
+PT0042,70,Female,2/5/2024,2/24/2024,Sepsis,Survived,No,19,0,UTI
+PT0043,19,Male,8/26/2024,9/2/2024,Sepsis,Died,No,7,0,None
+PT0044,77,Female,5/27/2024,6/15/2024,COVID-19,Died,No,19,3,None
+PT0045,88,Male,8/14/2024,9/3/2024,Stroke,Survived,No,20,0,UTI
+PT0046,61,Male,8/31/2024,9/23/2024,Sepsis,Survived,No,23,5,None
+PT0047,25,Male,12/2/2024,12/8/2024,MI,Survived,No,6,3,None
+PT0048,64,Male,12/30/2024,1/24/2025,Pneumonia,Died,No,25,0,None
+PT0049,52,Female,7/19/2024,7/29/2024,COVID-19,Survived,No,10,0,None
+PT0050,53,Male,6/2/2024,6/30/2024,MI,Survived,No,28,0,None
+PT0051,67,Female,3/13/2024,3/17/2024,COPD Exacerbation,Survived,No,4,0,None
+PT0052,21,Female,7/19/2024,8/17/2024,Pneumonia,Survived,No,29,0,Wound
+PT0053,19,Female,10/22/2024,11/2/2024,Stroke,Died,Yes,11,0,UTI
+PT0054,23,Male,1/17/2024,2/6/2024,Stroke,Died,No,20,8,None
+PT0055,71,Male,5/8/2024,5/12/2024,Trauma,Survived,No,4,2,None
+PT0056,21,Female,8/4/2024,9/3/2024,Pneumonia,Survived,No,30,4,None
+PT0057,71,Female,3/1/2024,3/31/2024,Sepsis,Survived,No,30,0,UTI
+PT0058,80,Male,4/13/2024,5/6/2024,COVID-19,Survived,No,23,0,None
+PT0059,35,Female,2/11/2024,2/27/2024,Stroke,Survived,No,16,0,None
+PT0060,61,Female,1/25/2024,1/27/2024,Sepsis,Survived,No,2,1,None
+PT0061,51,Female,2/8/2024,2/16/2024,Pneumonia,Survived,No,8,0,None
+PT0062,79,Female,10/17/2024,10/30/2024,COVID-19,Survived,No,13,2,None
+PT0063,31,Female,5/10/2024,5/28/2024,Pneumonia,Died,No,18,14,Pneumonia
+PT0064,65,Male,8/16/2024,9/7/2024,COPD Exacerbation,Survived,No,22,0,None
+PT0065,32,Female,4/17/2024,5/14/2024,COPD Exacerbation,Survived,No,27,0,None
+PT0066,89,Female,6/20/2024,7/20/2024,Sepsis,Died,No,30,9,None
+PT0067,79,Male,4/11/2024,5/6/2024,MI,Survived,No,25,0,None
+PT0068,57,Male,12/19/2024,1/9/2025,Pneumonia,Survived,No,21,0,None
+PT0069,70,Male,1/12/2024,1/18/2024,Sepsis,Died,No,6,0,None
+PT0070,41,Female,10/1/2024,10/6/2024,COPD Exacerbation,Died,No,5,0,None
+PT0071,43,Female,4/10/2024,5/9/2024,Trauma,Survived,No,29,0,None
+PT0072,77,Male,2/13/2024,2/26/2024,MI,Survived,No,13,0,UTI
+PT0073,58,Female,10/31/2024,11/21/2024,Stroke,Survived,No,21,0,None
+PT0074,46,Male,1/17/2024,2/15/2024,Pneumonia,Survived,No,29,0,None
+PT0075,32,Female,11/25/2024,12/20/2024,Pneumonia,Died,No,25,0,UTI
+PT0076,62,Female,2/26/2024,3/16/2024,Pneumonia,Survived,No,19,0,None
+PT0077,82,Female,11/6/2024,11/24/2024,Sepsis,Survived,No,18,0,None
+PT0078,88,Male,10/29/2024,11/18/2024,Sepsis,Survived,Yes,20,0,UTI
+PT0079,26,Male,1/12/2024,1/22/2024,Sepsis,Survived,No,10,0,UTI
+PT0080,18,Male,11/13/2024,11/18/2024,Sepsis,Survived,No,5,1,UTI
+PT0081,25,Male,3/20/2024,4/16/2024,Sepsis,Survived,No,27,0,UTI
+PT0082,80,Female,8/3/2024,8/25/2024,Stroke,Died,No,22,12,UTI
+PT0083,28,Female,12/4/2024,12/7/2024,Trauma,Survived,No,3,1,UTI
+PT0084,25,Female,9/20/2024,9/25/2024,Sepsis,Survived,No,5,0,UTI
+PT0085,52,Female,5/28/2024,5/31/2024,COVID-19,Survived,No,3,0,UTI
+PT0086,52,Female,3/21/2024,4/6/2024,Trauma,Survived,No,16,0,UTI
+PT0087,50,Female,8/2/2024,8/5/2024,Pneumonia,Survived,No,3,0,None
+PT0088,22,Female,7/16/2024,7/21/2024,COPD Exacerbation,Survived,No,5,1,None
+PT0089,58,Female,7/18/2024,7/25/2024,MI,Survived,No,7,0,None
+PT0090,45,Male,1/25/2024,2/2/2024,MI,Survived,Yes,8,0,Sepsis
+PT0091,24,Male,3/29/2024,4/9/2024,Sepsis,Survived,No,11,0,None
+PT0092,89,Male,9/24/2024,10/14/2024,Stroke,Survived,No,20,0,None
+PT0093,29,Female,5/22/2024,6/11/2024,Sepsis,Survived,No,20,0,None
+PT0094,51,Female,2/28/2024,3/26/2024,Stroke,Survived,No,27,0,None
+PT0095,50,Male,12/30/2024,1/22/2025,MI,Survived,No,23,0,Sepsis
+PT0096,65,Female,1/26/2024,2/25/2024,MI,Survived,Yes,30,0,None
+PT0097,40,Female,2/16/2024,2/29/2024,Stroke,Survived,No,13,0,None
+PT0098,79,Male,10/14/2024,10/18/2024,COPD Exacerbation,Survived,No,4,1,None
+PT0099,54,Male,9/22/2024,10/6/2024,Pneumonia,Survived,No,14,0,UTI
+PT0100,61,Female,1/16/2024,2/4/2024,Sepsis,Died,Yes,19,0,Sepsis
+PT0101,52,Male,7/17/2024,7/26/2024,Trauma,Survived,Yes,9,0,None
+PT0102,82,Female,10/8/2024,10/30/2024,Sepsis,Survived,No,22,4,None
+PT0103,64,Male,3/26/2024,4/11/2024,Pneumonia,Survived,No,16,0,None
+PT0104,20,Female,9/6/2024,9/8/2024,Pneumonia,Died,No,2,0,Wound
+PT0105,18,Female,9/26/2024,9/30/2024,Sepsis,Survived,No,4,0,None
+PT0106,22,Female,11/30/2024,12/27/2024,COVID-19,Survived,Yes,27,7,None
+PT0107,31,Female,4/26/2024,5/5/2024,MI,Survived,No,9,0,None
+PT0108,44,Male,1/7/2024,1/12/2024,COVID-19,Survived,No,5,0,None
+PT0109,26,Male,5/16/2024,6/2/2024,MI,Survived,No,17,0,None
+PT0110,32,Male,6/24/2024,7/18/2024,Stroke,Survived,No,24,0,UTI
+PT0111,59,Female,11/23/2024,12/4/2024,Sepsis,Died,No,11,0,UTI
+PT0112,68,Female,11/10/2024,11/23/2024,MI,Survived,No,13,0,UTI
+PT0113,80,Female,8/2/2024,8/17/2024,Pneumonia,Survived,Yes,15,1,UTI
+PT0114,69,Male,3/22/2024,4/6/2024,Trauma,Survived,No,15,0,UTI
+PT0115,21,Male,8/10/2024,8/13/2024,Trauma,Died,No,3,0,Sepsis
+PT0116,40,Male,4/12/2024,5/6/2024,Sepsis,Survived,No,24,0,None
+PT0117,32,Male,9/29/2024,10/5/2024,COVID-19,Died,No,6,0,None
+PT0118,60,Female,1/14/2024,1/20/2024,Trauma,Survived,No,6,0,None
+PT0119,46,Male,6/7/2024,6/14/2024,MI,Survived,No,7,1,None
+PT0120,53,Male,5/31/2024,6/14/2024,Pneumonia,Survived,Yes,14,0,UTI
+PT0121,30,Female,4/17/2024,4/27/2024,Stroke,Survived,No,10,4,UTI
+PT0122,49,Male,7/6/2024,7/29/2024,Stroke,Survived,No,23,3,UTI
+PT0123,88,Male,10/27/2024,11/25/2024,Sepsis,Survived,No,29,1,UTI
+PT0124,76,Female,4/7/2024,5/7/2024,Pneumonia,Survived,No,30,0,UTI
+PT0125,45,Male,5/10/2024,5/26/2024,COPD Exacerbation,Survived,No,16,0,UTI
+PT0126,83,Female,10/19/2024,11/3/2024,Pneumonia,Survived,No,15,0,None
+PT0127,59,Female,6/19/2024,7/14/2024,MI,Survived,No,25,0,None
+PT0128,62,Female,7/1/2024,7/9/2024,COVID-19,Survived,No,8,0,None
+PT0129,79,Male,12/29/2024,1/24/2025,Trauma,Survived,Yes,26,0,None
+PT0130,74,Female,2/8/2024,2/29/2024,Sepsis,Survived,No,21,0,None
+PT0131,23,Male,1/15/2024,1/18/2024,Trauma,Died,No,3,0,None
+PT0132,45,Male,1/4/2024,1/12/2024,Pneumonia,Survived,No,8,0,None
+PT0133,45,Male,12/14/2024,12/21/2024,Pneumonia,Survived,No,7,2,Pneumonia
+PT0134,61,Female,7/28/2024,8/15/2024,MI,Died,No,18,0,None
+PT0135,47,Male,6/9/2024,7/7/2024,Sepsis,Survived,No,28,4,None
+PT0136,79,Male,1/16/2024,2/11/2024,Sepsis,Survived,No,26,9,None
+PT0137,79,Female,4/17/2024,5/13/2024,MI,Survived,No,26,0,None
+PT0138,18,Male,11/6/2024,12/5/2024,Pneumonia,Died,No,29,13,UTI
+PT0139,44,Male,8/14/2024,8/17/2024,Sepsis,Survived,No,3,0,None
+PT0140,79,Male,6/18/2024,6/22/2024,Stroke,Survived,No,4,0,None
+PT0141,20,Male,2/3/2024,2/9/2024,COPD Exacerbation,Survived,No,6,0,None
+PT0142,87,Male,9/7/2024,9/13/2024,MI,Survived,No,6,2,None
+PT0143,89,Male,9/3/2024,9/5/2024,Sepsis,Survived,No,2,1,UTI
+PT0144,44,Female,9/25/2024,10/4/2024,Stroke,Survived,No,9,8,None
+PT0145,26,Male,5/20/2024,6/2/2024,Pneumonia,Survived,No,13,0,None
+PT0146,79,Male,9/30/2024,10/25/2024,Pneumonia,Survived,No,25,0,Pneumonia
+PT0147,54,Female,4/5/2024,4/10/2024,COPD Exacerbation,Survived,No,5,0,Pneumonia
+PT0148,68,Male,8/14/2024,8/28/2024,Sepsis,Survived,No,14,0,Pneumonia
+PT0149,61,Female,2/8/2024,3/3/2024,Pneumonia,Survived,No,24,6,Pneumonia
+PT0150,41,Male,10/28/2024,11/13/2024,MI,Survived,No,16,0,Pneumonia
+PT0151,76,Male,1/29/2024,2/10/2024,MI,Survived,No,12,0,Pneumonia
+PT0152,49,Male,11/13/2024,11/24/2024,MI,Survived,No,11,0,Wound
+PT0153,69,Male,9/1/2024,9/5/2024,Sepsis,Survived,No,4,2,None
+PT0154,79,Male,8/23/2024,9/15/2024,Sepsis,Survived,No,23,0,None
+PT0155,75,Male,7/3/2024,7/18/2024,Sepsis,Survived,No,15,0,None
+PT0156,69,Male,9/28/2024,10/15/2024,Pneumonia,Survived,Yes,17,0,None
+PT0157,29,Male,8/23/2024,9/3/2024,MI,Survived,No,11,0,None
+PT0158,56,Male,8/26/2024,9/25/2024,Trauma,Died,No,30,1,None
+PT0159,19,Male,9/22/2024,10/3/2024,COPD Exacerbation,Died,No,11,0,Sepsis
+PT0160,20,Male,12/24/2024,1/6/2025,COPD Exacerbation,Survived,No,13,10,None
+PT0161,73,Male,12/5/2024,12/15/2024,Stroke,Survived,No,10,2,Wound
+PT0162,76,Female,3/5/2024,3/7/2024,MI,Died,No,2,0,None
+PT0163,19,Male,6/25/2024,7/1/2024,Sepsis,Survived,No,6,0,None
+PT0164,19,Female,1/3/2024,1/24/2024,Stroke,Survived,No,21,11,None
+PT0165,71,Female,5/21/2024,5/30/2024,Stroke,Survived,No,9,0,UTI
+PT0166,18,Male,6/6/2024,6/18/2024,Pneumonia,Survived,No,12,0,UTI
+PT0167,36,Female,11/19/2024,12/2/2024,Sepsis,Survived,No,13,0,UTI
+PT0168,19,Female,5/25/2024,5/27/2024,COVID-19,Survived,No,2,0,UTI
+PT0169,70,Male,10/19/2024,11/14/2024,Sepsis,Survived,No,26,6,UTI
+PT0170,61,Male,6/1/2024,6/24/2024,Pneumonia,Survived,No,23,0,UTI
+PT0171,49,Female,7/11/2024,8/1/2024,Stroke,Survived,No,21,2,None
+PT0172,87,Female,3/13/2024,4/11/2024,COPD Exacerbation,Survived,No,29,3,Pneumonia
+PT0173,49,Male,10/31/2024,11/26/2024,MI,Survived,No,26,0,Pneumonia
+PT0174,85,Male,12/9/2024,12/21/2024,MI,Survived,No,12,0,Pneumonia
+PT0175,72,Male,5/19/2024,5/25/2024,Pneumonia,Survived,No,6,0,Pneumonia
+PT0176,73,Male,7/5/2024,7/21/2024,MI,Survived,No,16,0,Pneumonia
+PT0177,34,Female,10/19/2024,10/25/2024,Sepsis,Survived,No,6,0,Pneumonia
+PT0178,55,Male,3/1/2024,3/14/2024,Trauma,Died,No,13,0,Pneumonia
+PT0179,41,Male,7/16/2024,7/22/2024,MI,Survived,No,6,0,Pneumonia
+PT0180,86,Female,10/21/2024,11/8/2024,Pneumonia,Died,No,18,0,None
+PT0181,87,Male,11/14/2024,12/2/2024,Pneumonia,Survived,No,18,0,None
+PT0182,28,Male,10/28/2024,11/22/2024,Pneumonia,Survived,No,25,0,UTI
+PT0183,33,Female,12/9/2024,12/22/2024,Sepsis,Survived,Yes,13,0,None
+PT0184,76,Female,1/11/2024,2/5/2024,Sepsis,Died,No,25,0,None
+PT0185,87,Male,3/2/2024,3/31/2024,MI,Survived,No,29,4,None
+PT0186,20,Male,11/28/2024,12/14/2024,Stroke,Survived,No,16,0,None
+PT0187,37,Male,8/13/2024,8/29/2024,Sepsis,Survived,No,16,0,Pneumonia
+PT0188,76,Male,6/1/2024,6/8/2024,Pneumonia,Survived,No,7,0,None
+PT0189,53,Male,7/17/2024,7/30/2024,Pneumonia,Survived,Yes,13,0,None
+PT0190,36,Male,2/21/2024,3/20/2024,Trauma,Died,No,28,11,None
+PT0191,84,Male,9/16/2024,10/16/2024,Sepsis,Survived,No,30,0,UTI
+PT0192,36,Male,2/28/2024,3/20/2024,MI,Survived,No,21,0,UTI
+PT0193,37,Male,3/12/2024,3/31/2024,Trauma,Survived,No,19,5,UTI
+PT0194,88,Male,5/27/2024,6/11/2024,MI,Survived,No,15,0,UTI
+PT0195,69,Male,12/14/2024,12/17/2024,Trauma,Survived,No,3,0,UTI
+PT0196,50,Male,3/3/2024,3/13/2024,Sepsis,Survived,No,10,0,None
+PT0197,57,Male,11/5/2024,11/11/2024,COVID-19,Survived,No,6,0,None
+PT0198,56,Female,8/30/2024,9/20/2024,Pneumonia,Died,No,21,9,None
+PT0199,18,Female,12/31/2024,1/27/2025,Pneumonia,Survived,No,27,12,None
+PT0200,28,Female,11/25/2024,12/25/2024,MI,Survived,No,30,0,UTI
+PT0201,74,Female,4/16/2024,4/18/2024,COVID-19,Survived,No,2,0,None
+PT0202,67,Male,8/13/2024,9/6/2024,Trauma,Died,No,24,0,None
+PT0203,40,Male,11/8/2024,11/12/2024,Pneumonia,Survived,No,4,3,Pneumonia
+PT0204,48,Male,8/5/2024,8/12/2024,Sepsis,Survived,No,7,0,Pneumonia
+PT0205,59,Female,8/28/2024,9/3/2024,COVID-19,Died,No,6,0,Pneumonia
+PT0206,24,Female,9/15/2024,10/7/2024,Sepsis,Survived,No,22,0,None
+PT0207,33,Male,9/18/2024,10/16/2024,COPD Exacerbation,Survived,No,28,4,None
+PT0208,77,Male,1/5/2024,1/11/2024,Trauma,Survived,No,6,0,Sepsis
+PT0209,19,Male,9/17/2024,9/19/2024,Stroke,Died,No,2,1,None
+PT0210,18,Male,2/23/2024,3/12/2024,Sepsis,Survived,No,18,0,None
+PT0211,65,Female,2/16/2024,3/7/2024,Stroke,Survived,No,20,0,Wound
+PT0212,29,Female,8/2/2024,8/17/2024,Sepsis,Survived,No,15,0,None
+PT0213,86,Male,6/25/2024,7/8/2024,Trauma,Survived,No,13,0,None
+PT0214,54,Female,1/9/2024,1/20/2024,Stroke,Survived,No,11,0,None
+PT0215,49,Female,4/8/2024,4/29/2024,Trauma,Survived,No,21,0,UTI
+PT0216,26,Male,1/20/2024,2/11/2024,Pneumonia,Survived,No,22,0,UTI
+PT0217,36,Male,8/28/2024,9/16/2024,COVID-19,Survived,No,19,13,UTI
+PT0218,65,Male,3/1/2024,3/26/2024,Stroke,Survived,No,25,0,UTI
+PT0219,20,Male,6/26/2024,7/24/2024,Pneumonia,Survived,No,28,11,None
+PT0220,37,Male,12/3/2024,12/15/2024,Pneumonia,Died,No,12,9,None
+PT0221,41,Male,3/2/2024,3/5/2024,COPD Exacerbation,Survived,No,3,0,Sepsis
+PT0222,71,Male,5/24/2024,6/19/2024,MI,Survived,No,26,11,Sepsis
+PT0223,50,Male,8/3/2024,8/22/2024,Trauma,Survived,Yes,19,0,Sepsis
+PT0224,41,Female,1/3/2024,2/2/2024,Pneumonia,Survived,Yes,30,10,Sepsis
+PT0225,89,Male,6/8/2024,7/4/2024,Pneumonia,Survived,No,26,0,None
+PT0226,53,Male,8/14/2024,8/22/2024,Stroke,Survived,No,8,0,Wound
+PT0227,55,Male,9/25/2024,10/20/2024,Sepsis,Survived,No,25,0,None
+PT0228,42,Female,4/29/2024,5/15/2024,Stroke,Survived,No,16,0,None
+PT0229,35,Male,3/29/2024,4/10/2024,COVID-19,Survived,No,12,3,None
+PT0230,83,Male,11/24/2024,12/13/2024,COVID-19,Survived,No,19,0,None
+PT0231,71,Female,3/8/2024,4/1/2024,COVID-19,Survived,No,24,0,Wound
+PT0232,52,Female,12/22/2024,1/4/2025,COPD Exacerbation,Survived,No,13,0,None
+PT0233,78,Female,4/7/2024,4/14/2024,Sepsis,Survived,No,7,4,None
+PT0234,58,Male,9/23/2024,10/14/2024,Stroke,Survived,No,21,1,Sepsis
+PT0235,50,Male,4/14/2024,5/8/2024,Stroke,Died,No,24,11,Sepsis
+PT0236,85,Female,11/18/2024,12/2/2024,Trauma,Survived,No,14,9,Sepsis
+PT0237,50,Female,5/2/2024,5/23/2024,Pneumonia,Survived,No,21,0,Sepsis
+PT0238,31,Female,1/29/2024,2/15/2024,Stroke,Survived,No,17,0,None
+PT0239,38,Female,5/16/2024,6/4/2024,Pneumonia,Survived,No,19,0,None
+PT0240,65,Male,7/13/2024,7/24/2024,Stroke,Survived,No,11,0,UTI
+PT0241,37,Female,8/13/2024,9/11/2024,Trauma,Died,No,29,0,None
+PT0242,25,Male,11/27/2024,12/21/2024,COPD Exacerbation,Survived,No,24,9,None
+PT0243,24,Male,6/18/2024,6/27/2024,Sepsis,Survived,No,9,0,None
+PT0244,84,Male,1/9/2024,1/28/2024,COVID-19,Survived,No,19,0,Sepsis
+PT0245,34,Male,2/9/2024,3/2/2024,MI,Died,No,22,10,Sepsis
+PT0246,50,Male,1/25/2024,1/27/2024,Pneumonia,Survived,No,2,0,Sepsis
+PT0247,65,Male,9/17/2024,10/11/2024,Sepsis,Survived,No,24,0,Sepsis
+PT0248,76,Female,8/13/2024,8/22/2024,Sepsis,Survived,Yes,9,0,Sepsis
+PT0249,39,Male,5/3/2024,6/2/2024,Pneumonia,Survived,No,30,0,Pneumonia
+PT0250,47,Female,2/7/2024,2/14/2024,COVID-19,Survived,No,7,2,Pneumonia
+PT0251,55,Male,11/23/2024,11/29/2024,Stroke,Died,No,6,0,Pneumonia
+PT0252,68,Male,9/7/2024,9/23/2024,Trauma,Survived,No,16,4,Pneumonia
+PT0253,71,Male,6/24/2024,7/17/2024,Sepsis,Died,No,23,13,Pneumonia
+PT0254,25,Male,3/30/2024,4/15/2024,Pneumonia,Survived,No,16,0,Pneumonia
+PT0255,44,Male,2/6/2024,2/9/2024,Stroke,Survived,No,3,0,Pneumonia
+PT0256,44,Male,11/11/2024,11/13/2024,Pneumonia,Survived,No,2,0,None
+PT0257,38,Male,6/24/2024,7/18/2024,Stroke,Survived,Yes,24,8,None
+PT0258,47,Female,10/10/2024,11/3/2024,COVID-19,Died,No,24,0,None
+PT0259,45,Male,3/21/2024,4/17/2024,Stroke,Survived,No,27,0,None
+PT0260,81,Female,4/23/2024,5/5/2024,MI,Survived,No,12,7,Pneumonia
+PT0261,86,Male,2/9/2024,2/20/2024,Pneumonia,Survived,No,11,0,None
+PT0262,78,Female,10/27/2024,11/15/2024,Pneumonia,Survived,No,19,0,None
+PT0263,65,Female,8/11/2024,8/30/2024,Pneumonia,Survived,No,19,1,None
+PT0264,36,Female,11/13/2024,12/1/2024,MI,Survived,No,18,5,None
+PT0265,21,Male,12/14/2024,1/10/2025,Pneumonia,Survived,No,27,0,None
+PT0266,52,Male,4/24/2024,5/3/2024,Sepsis,Died,Yes,9,7,UTI
+PT0267,81,Male,7/4/2024,7/20/2024,MI,Survived,Yes,16,0,None
+PT0268,66,Female,11/18/2024,11/27/2024,Sepsis,Survived,Yes,9,0,None
+PT0269,34,Female,2/25/2024,3/14/2024,Pneumonia,Survived,No,18,0,None
+PT0270,61,Female,2/9/2024,2/22/2024,Sepsis,Survived,No,13,0,UTI
+PT0271,47,Male,12/19/2024,1/16/2025,COVID-19,Survived,No,28,4,Sepsis
+PT0272,63,Female,2/9/2024,2/18/2024,MI,Survived,No,9,0,None
+PT0273,23,Female,12/12/2024,1/7/2025,Stroke,Died,No,26,0,None
+PT0274,54,Male,8/24/2024,9/8/2024,Pneumonia,Survived,No,15,0,None
+PT0275,41,Male,10/15/2024,10/20/2024,COVID-19,Survived,No,5,3,None
+PT0276,63,Female,9/18/2024,9/20/2024,MI,Survived,No,2,1,None
+PT0277,70,Female,8/3/2024,8/5/2024,Sepsis,Survived,No,2,1,Sepsis
+PT0278,77,Female,5/26/2024,6/15/2024,Trauma,Survived,No,20,1,None
+PT0279,80,Male,12/1/2024,12/18/2024,Sepsis,Survived,No,17,9,None
+PT0280,49,Female,6/16/2024,7/1/2024,Stroke,Survived,Yes,15,0,None
+PT0281,50,Male,4/1/2024,4/23/2024,MI,Survived,No,22,14,None
+PT0282,84,Male,12/18/2024,1/4/2025,Sepsis,Survived,No,17,0,Sepsis
+PT0283,35,Male,2/28/2024,3/5/2024,COVID-19,Survived,No,6,5,Pneumonia
+PT0284,42,Female,2/28/2024,3/9/2024,COPD Exacerbation,Died,No,10,2,None
+PT0285,71,Female,10/30/2024,11/26/2024,MI,Survived,No,27,0,None
+PT0286,75,Male,6/17/2024,7/16/2024,Pneumonia,Survived,No,29,0,None
+PT0287,84,Male,9/25/2024,9/28/2024,Pneumonia,Survived,No,3,0,Sepsis
+PT0288,63,Female,12/28/2024,1/16/2025,Sepsis,Survived,No,19,0,Sepsis
+PT0289,41,Male,2/14/2024,2/21/2024,COPD Exacerbation,Survived,No,7,3,Sepsis
+PT0290,49,Female,12/10/2024,12/20/2024,Sepsis,Survived,No,10,0,Sepsis
+PT0291,64,Male,6/29/2024,7/1/2024,Stroke,Died,No,2,1,Sepsis
+PT0292,40,Male,6/18/2024,6/28/2024,COPD Exacerbation,Survived,No,10,0,Sepsis
+PT0293,83,Male,12/21/2024,1/16/2025,Pneumonia,Survived,No,26,0,None
+PT0294,44,Male,7/9/2024,7/26/2024,MI,Survived,No,17,13,None
+PT0295,19,Female,6/3/2024,6/17/2024,Pneumonia,Survived,No,14,2,None
+PT0296,34,Male,7/6/2024,7/16/2024,COVID-19,Survived,No,10,3,None
+PT0297,50,Male,1/7/2024,1/29/2024,Stroke,Survived,No,22,0,None
+PT0298,26,Female,5/12/2024,5/26/2024,Pneumonia,Died,No,14,10,None
+PT0299,60,Male,8/22/2024,9/1/2024,Sepsis,Survived,No,10,0,Pneumonia
+PT0300,65,Male,2/14/2024,2/26/2024,Stroke,Survived,No,12,0,None
+PT0301,56,Female,11/9/2024,11/14/2024,COPD Exacerbation,Survived,No,5,1,None
+PT0302,59,Female,9/5/2024,9/8/2024,COPD Exacerbation,Died,No,3,0,Sepsis
+PT0303,43,Male,1/31/2024,3/1/2024,MI,Survived,No,30,0,None
+PT0304,67,Female,1/23/2024,1/30/2024,Pneumonia,Survived,No,7,0,None
+PT0305,42,Female,6/8/2024,6/23/2024,Pneumonia,Survived,No,15,11,Sepsis
+PT0306,41,Male,12/28/2024,1/2/2025,Pneumonia,Survived,No,5,0,Sepsis
+PT0307,30,Male,6/6/2024,6/13/2024,MI,Survived,Yes,7,2,Sepsis
+PT0308,77,Female,2/8/2024,2/28/2024,Trauma,Survived,No,20,14,Sepsis
+PT0309,24,Female,3/22/2024,3/29/2024,Stroke,Survived,No,7,0,None
+PT0310,74,Male,12/21/2024,12/24/2024,Pneumonia,Died,No,3,0,Sepsis
+PT0311,53,Female,9/14/2024,10/3/2024,MI,Survived,No,19,0,None
+PT0312,62,Female,7/24/2024,8/7/2024,Trauma,Survived,No,14,0,None
+PT0313,37,Male,3/17/2024,3/27/2024,COPD Exacerbation,Survived,Yes,10,0,None
+PT0314,82,Male,1/12/2024,2/5/2024,Trauma,Survived,No,24,0,None
+PT0315,25,Male,10/21/2024,11/10/2024,Sepsis,Survived,Yes,20,7,None
+PT0316,33,Female,8/11/2024,8/25/2024,Pneumonia,Survived,No,14,10,Pneumonia
+PT0317,31,Male,1/13/2024,1/25/2024,Trauma,Survived,No,12,0,None
+PT0318,32,Female,2/15/2024,2/17/2024,MI,Survived,No,2,1,Wound
+PT0319,83,Female,6/3/2024,6/28/2024,Sepsis,Survived,No,25,0,None
+PT0320,49,Female,4/22/2024,5/15/2024,COPD Exacerbation,Survived,No,23,0,None
+PT0321,80,Male,8/20/2024,8/28/2024,Trauma,Died,No,8,0,None
+PT0322,68,Female,1/17/2024,2/12/2024,MI,Survived,Yes,26,0,None
+PT0323,42,Male,12/25/2024,1/16/2025,MI,Survived,No,22,2,None
+PT0324,75,Female,8/10/2024,8/26/2024,Sepsis,Survived,No,16,0,None
+PT0325,80,Male,12/19/2024,12/21/2024,Stroke,Survived,No,2,0,None
+PT0326,79,Male,7/6/2024,7/19/2024,Stroke,Survived,No,13,0,Pneumonia
+PT0327,39,Female,12/9/2024,1/5/2025,Trauma,Survived,No,27,6,None
+PT0328,75,Male,12/30/2024,1/7/2025,Trauma,Survived,No,8,0,None
+PT0329,75,Male,6/11/2024,6/27/2024,Trauma,Survived,Yes,16,0,Pneumonia
+PT0330,66,Female,11/21/2024,12/13/2024,Pneumonia,Survived,No,22,0,Pneumonia
+PT0331,69,Female,3/14/2024,4/3/2024,COPD Exacerbation,Survived,No,20,0,None
+PT0332,59,Female,8/20/2024,9/18/2024,COPD Exacerbation,Survived,No,29,0,None
+PT0333,87,Female,8/11/2024,9/10/2024,MI,Survived,No,30,0,Pneumonia
+PT0334,32,Male,11/14/2024,12/10/2024,COPD Exacerbation,Survived,Yes,26,0,None
+PT0335,71,Male,2/29/2024,3/2/2024,Trauma,Survived,No,2,0,None
+PT0336,77,Male,11/30/2024,12/18/2024,Stroke,Survived,No,18,0,None
+PT0337,25,Male,8/9/2024,8/27/2024,Stroke,Died,Yes,18,0,None
+PT0338,70,Female,2/6/2024,2/10/2024,Pneumonia,Survived,No,4,0,Sepsis
+PT0339,77,Female,10/4/2024,10/17/2024,Sepsis,Died,No,13,3,Wound
+PT0340,22,Male,7/14/2024,7/21/2024,MI,Survived,No,7,0,None
+PT0341,85,Male,12/17/2024,1/13/2025,COPD Exacerbation,Survived,No,27,4,None
+PT0342,23,Female,8/29/2024,9/10/2024,Sepsis,Survived,No,12,0,Pneumonia
+PT0343,64,Male,11/19/2024,11/23/2024,Pneumonia,Survived,No,4,3,Sepsis
+PT0344,72,Female,8/6/2024,8/15/2024,MI,Died,No,9,0,None
+PT0345,57,Male,7/10/2024,7/25/2024,Pneumonia,Survived,No,15,13,UTI
+PT0346,69,Female,1/17/2024,2/1/2024,Pneumonia,Survived,No,15,0,None
+PT0347,33,Male,1/12/2024,1/23/2024,Pneumonia,Survived,No,11,0,None
+PT0348,30,Female,7/11/2024,7/14/2024,Pneumonia,Survived,No,3,0,None
+PT0349,47,Female,1/22/2024,2/6/2024,Pneumonia,Survived,No,15,8,None
+PT0350,36,Female,4/29/2024,5/9/2024,Sepsis,Survived,No,10,0,None
+PT0351,34,Female,7/28/2024,8/1/2024,Stroke,Survived,No,4,0,Pneumonia
+PT0352,80,Female,11/1/2024,11/23/2024,Trauma,Survived,No,22,14,Pneumonia
+PT0353,36,Female,9/26/2024,10/23/2024,Stroke,Survived,No,27,3,Pneumonia
+PT0354,75,Male,7/10/2024,7/19/2024,COPD Exacerbation,Survived,No,9,0,Pneumonia
+PT0355,72,Female,6/23/2024,7/10/2024,Pneumonia,Survived,No,17,10,Pneumonia
+PT0356,79,Female,10/11/2024,10/14/2024,Sepsis,Died,No,3,0,Pneumonia
+PT0357,40,Male,7/22/2024,7/29/2024,COPD Exacerbation,Survived,No,7,6,Pneumonia
+PT0358,26,Female,6/12/2024,7/11/2024,Pneumonia,Survived,No,29,1,None
+PT0359,29,Female,9/7/2024,9/29/2024,Stroke,Survived,No,22,0,None
+PT0360,18,Female,8/14/2024,9/13/2024,MI,Survived,Yes,30,7,None
+PT0361,75,Male,1/7/2024,2/3/2024,MI,Survived,No,27,0,None
+PT0362,18,Male,1/29/2024,2/24/2024,Pneumonia,Died,No,26,0,None
+PT0363,51,Female,2/2/2024,2/15/2024,Sepsis,Survived,No,13,8,UTI
+PT0364,65,Female,5/13/2024,5/19/2024,MI,Died,No,6,0,None
+PT0365,18,Male,3/19/2024,3/22/2024,Pneumonia,Survived,No,3,0,None
+PT0366,33,Female,2/27/2024,3/15/2024,MI,Survived,No,17,0,None
+PT0367,78,Female,1/26/2024,2/1/2024,COPD Exacerbation,Survived,No,6,3,Pneumonia
+PT0368,81,Male,8/13/2024,8/29/2024,COVID-19,Survived,No,16,0,Pneumonia
+PT0369,80,Female,10/11/2024,10/24/2024,Sepsis,Survived,No,13,0,Pneumonia
+PT0370,86,Male,1/4/2024,1/9/2024,Trauma,Survived,No,5,2,Pneumonia
+PT0371,39,Male,4/8/2024,4/24/2024,Stroke,Survived,No,16,8,Pneumonia
+PT0372,84,Male,2/8/2024,2/20/2024,Sepsis,Survived,No,12,3,None
+PT0373,43,Female,9/27/2024,10/14/2024,Pneumonia,Survived,No,17,14,None
+PT0374,33,Male,10/11/2024,11/4/2024,COPD Exacerbation,Survived,No,24,10,None
+PT0375,68,Male,6/5/2024,6/12/2024,Sepsis,Survived,No,7,1,Pneumonia
+PT0376,74,Male,3/15/2024,3/30/2024,Sepsis,Survived,No,15,0,None
+PT0377,46,Male,10/14/2024,11/2/2024,Pneumonia,Survived,No,19,0,None
+PT0378,86,Female,5/9/2024,5/22/2024,Trauma,Survived,Yes,13,0,None
+PT0379,64,Male,6/23/2024,7/21/2024,COPD Exacerbation,Survived,No,28,9,None
+PT0380,79,Male,3/24/2024,4/5/2024,COPD Exacerbation,Survived,No,12,6,None
+PT0381,86,Female,1/22/2024,2/5/2024,Sepsis,Died,No,14,0,UTI
+PT0382,33,Male,1/27/2024,2/18/2024,Pneumonia,Survived,No,22,0,None
+PT0383,65,Male,7/13/2024,8/6/2024,MI,Survived,No,24,11,None
+PT0384,56,Male,12/2/2024,12/14/2024,Stroke,Survived,Yes,12,0,None
+PT0385,50,Male,8/23/2024,9/16/2024,Pneumonia,Survived,Yes,24,0,Wound
+PT0386,40,Male,4/1/2024,4/18/2024,MI,Survived,No,17,9,None
+PT0387,27,Male,1/21/2024,2/6/2024,COVID-19,Survived,No,16,0,Pneumonia
+PT0388,86,Male,10/29/2024,11/20/2024,COPD Exacerbation,Survived,No,22,0,Pneumonia
+PT0389,51,Female,12/22/2024,1/20/2025,COPD Exacerbation,Survived,No,29,0,Pneumonia
+PT0390,69,Male,3/24/2024,4/9/2024,COVID-19,Survived,No,16,0,Pneumonia
+PT0391,27,Female,9/18/2024,10/14/2024,Sepsis,Survived,No,26,0,Pneumonia
+PT0392,36,Female,5/26/2024,5/31/2024,MI,Survived,No,5,0,None
+PT0393,75,Male,9/13/2024,9/25/2024,COVID-19,Died,No,12,0,None
+PT0394,18,Female,2/27/2024,3/18/2024,Pneumonia,Survived,No,20,0,UTI
+PT0395,86,Male,1/15/2024,1/31/2024,COPD Exacerbation,Died,No,16,0,None
+PT0396,21,Female,6/10/2024,6/15/2024,MI,Survived,No,5,0,None
+PT0397,33,Male,6/11/2024,7/3/2024,MI,Survived,No,22,0,None
+PT0398,41,Male,11/15/2024,11/29/2024,MI,Survived,No,14,0,Pneumonia
+PT0399,19,Male,10/7/2024,10/30/2024,COVID-19,Survived,No,23,7,Pneumonia
+PT0400,49,Female,10/6/2024,10/26/2024,COPD Exacerbation,Survived,Yes,20,0,Pneumonia
+PT0401,41,Male,1/12/2024,1/15/2024,Pneumonia,Survived,No,3,0,Pneumonia
+PT0402,29,Female,9/30/2024,10/15/2024,Trauma,Survived,No,15,1,Pneumonia
+PT0403,67,Male,9/27/2024,10/27/2024,Sepsis,Survived,No,30,0,None
+PT0404,52,Female,7/26/2024,7/31/2024,Sepsis,Survived,No,5,0,None
+PT0405,50,Male,1/27/2024,2/13/2024,Stroke,Survived,No,17,12,UTI
+PT0406,50,Female,3/12/2024,4/3/2024,Stroke,Survived,Yes,22,0,None
+PT0407,78,Male,2/29/2024,3/21/2024,Stroke,Survived,No,21,0,None
+PT0408,68,Male,5/24/2024,6/8/2024,COVID-19,Died,No,15,0,None
+PT0409,60,Male,4/2/2024,4/30/2024,COPD Exacerbation,Died,No,28,12,None
+PT0410,29,Male,11/4/2024,12/4/2024,MI,Survived,No,30,1,None
+PT0411,84,Female,1/8/2024,1/24/2024,Pneumonia,Survived,No,16,6,None
+PT0412,82,Male,3/19/2024,4/17/2024,COVID-19,Survived,No,29,5,None
+PT0413,50,Female,1/27/2024,1/31/2024,COVID-19,Survived,No,4,0,Wound
+PT0414,57,Male,6/22/2024,7/1/2024,COPD Exacerbation,Survived,No,9,0,None
+PT0415,60,Male,2/19/2024,3/7/2024,Pneumonia,Survived,No,17,0,None
+PT0416,61,Male,7/17/2024,7/28/2024,Pneumonia,Survived,No,11,0,None
+PT0417,46,Male,12/14/2024,12/19/2024,Sepsis,Survived,No,5,0,None
+PT0418,30,Female,6/29/2024,7/18/2024,Pneumonia,Survived,No,19,0,None
+PT0419,29,Male,1/24/2024,1/27/2024,Sepsis,Survived,No,3,0,None
+PT0420,63,Male,11/11/2024,11/29/2024,COVID-19,Died,No,18,0,Pneumonia
+PT0421,19,Female,2/15/2024,2/29/2024,Stroke,Survived,No,14,0,None
+PT0422,52,Female,1/15/2024,1/20/2024,Pneumonia,Survived,No,5,1,None
+PT0423,25,Male,6/1/2024,6/28/2024,Sepsis,Died,No,27,0,None
+PT0424,43,Male,8/9/2024,9/4/2024,Pneumonia,Survived,No,26,2,None
+PT0425,51,Female,7/24/2024,8/5/2024,Pneumonia,Survived,No,12,0,Pneumonia
+PT0426,24,Male,9/29/2024,10/7/2024,Sepsis,Survived,No,8,0,Pneumonia
+PT0427,85,Male,8/23/2024,9/5/2024,Sepsis,Survived,Yes,13,0,Pneumonia
+PT0428,75,Male,12/5/2024,12/16/2024,COPD Exacerbation,Survived,No,11,0,Pneumonia
+PT0429,46,Female,8/15/2024,8/23/2024,COVID-19,Survived,No,8,0,Pneumonia
+PT0430,53,Female,1/9/2024,1/23/2024,Sepsis,Died,No,14,0,Pneumonia
+PT0431,38,Male,6/14/2024,6/22/2024,Stroke,Survived,No,8,0,Pneumonia
+PT0432,53,Male,11/14/2024,12/9/2024,Trauma,Survived,No,25,0,None
+PT0433,27,Male,8/1/2024,8/19/2024,Sepsis,Survived,No,18,8,None
+PT0434,41,Female,4/26/2024,5/7/2024,Pneumonia,Survived,No,11,0,Pneumonia
+PT0435,81,Male,12/9/2024,1/8/2025,Trauma,Survived,No,30,11,None
+PT0436,66,Male,3/12/2024,3/23/2024,Pneumonia,Survived,Yes,11,0,None
+PT0437,53,Female,3/4/2024,3/29/2024,MI,Survived,No,25,0,None
+PT0438,41,Male,7/23/2024,7/28/2024,MI,Survived,No,5,0,None
+PT0439,40,Female,7/27/2024,8/17/2024,Sepsis,Died,No,21,5,None
+PT0440,79,Male,3/12/2024,3/17/2024,Sepsis,Survived,No,5,0,None
+PT0441,54,Male,10/3/2024,10/26/2024,COPD Exacerbation,Survived,No,23,0,None
+PT0442,29,Male,9/30/2024,10/8/2024,Pneumonia,Survived,No,8,0,None
+PT0443,72,Female,11/15/2024,12/8/2024,Sepsis,Died,No,23,0,None
+PT0444,30,Female,12/3/2024,12/5/2024,COPD Exacerbation,Survived,No,2,0,None
+PT0445,40,Female,12/31/2024,1/13/2025,Stroke,Died,No,13,0,None
+PT0446,47,Male,4/4/2024,4/29/2024,Pneumonia,Survived,Yes,25,2,None
+PT0447,34,Female,6/14/2024,6/28/2024,Trauma,Survived,No,14,0,None
+PT0448,79,Male,2/1/2024,2/12/2024,Sepsis,Survived,No,11,0,Wound
+PT0449,30,Male,1/11/2024,1/27/2024,Trauma,Survived,Yes,16,0,None
+PT0450,76,Female,10/27/2024,11/24/2024,COPD Exacerbation,Survived,No,28,0,None
+PT0451,36,Male,8/4/2024,8/18/2024,MI,Survived,No,14,0,Wound
+PT0452,66,Male,10/15/2024,11/8/2024,Stroke,Survived,No,24,13,Wound
+PT0453,29,Male,4/11/2024,5/4/2024,COVID-19,Survived,No,23,0,None
+PT0454,78,Male,9/23/2024,10/16/2024,Pneumonia,Died,No,23,0,None
+PT0455,36,Male,8/1/2024,8/23/2024,COPD Exacerbation,Survived,No,22,0,UTI
+PT0456,26,Female,6/27/2024,7/20/2024,Pneumonia,Died,No,23,10,None
+PT0457,88,Male,3/28/2024,4/26/2024,Sepsis,Survived,No,29,11,None
+PT0458,45,Female,2/10/2024,2/20/2024,Sepsis,Survived,No,10,0,None
+PT0459,69,Female,3/16/2024,4/12/2024,COVID-19,Survived,No,27,0,None
+PT0460,33,Male,2/15/2024,2/25/2024,COVID-19,Survived,No,10,0,None
+PT0461,86,Male,6/8/2024,6/24/2024,Pneumonia,Survived,No,16,0,None
+PT0462,29,Male,3/20/2024,3/31/2024,Pneumonia,Survived,No,11,0,None
+PT0463,42,Female,11/5/2024,11/30/2024,COPD Exacerbation,Survived,Yes,25,0,Wound
+PT0464,69,Male,3/26/2024,4/22/2024,Stroke,Died,No,27,0,None
+PT0465,70,Female,4/1/2024,4/27/2024,Pneumonia,Survived,No,26,0,None
+PT0466,40,Male,5/27/2024,6/26/2024,MI,Survived,No,30,0,None
+PT0467,33,Female,6/9/2024,6/20/2024,Stroke,Died,No,11,0,None
+PT0468,74,Male,7/20/2024,7/29/2024,COVID-19,Survived,No,9,0,Sepsis
+PT0469,56,Male,8/29/2024,9/23/2024,Sepsis,Survived,No,25,0,None
+PT0470,70,Female,12/18/2024,1/4/2025,Stroke,Survived,No,17,0,None
+PT0471,59,Female,1/2/2024,1/20/2024,Stroke,Survived,No,18,11,None
+PT0472,75,Male,8/12/2024,9/8/2024,COPD Exacerbation,Survived,No,27,0,None
+PT0473,56,Female,10/15/2024,11/12/2024,Stroke,Survived,No,28,0,None
+PT0474,31,Male,8/20/2024,8/26/2024,MI,Survived,Yes,6,0,None
+PT0475,22,Female,3/17/2024,3/22/2024,Sepsis,Survived,No,5,0,None
+PT0476,52,Female,4/25/2024,5/14/2024,Trauma,Survived,No,19,0,None
+PT0477,35,Male,6/2/2024,6/27/2024,Stroke,Survived,No,25,0,None
+PT0478,26,Male,4/12/2024,5/2/2024,Pneumonia,Survived,No,20,0,None
+PT0479,75,Male,7/12/2024,7/17/2024,MI,Survived,No,5,0,None
+PT0480,34,Male,6/14/2024,7/13/2024,Sepsis,Survived,No,29,0,None
+PT0481,24,Female,12/24/2024,1/1/2025,Pneumonia,Survived,No,8,0,None
+PT0482,63,Male,3/30/2024,4/10/2024,Trauma,Died,No,11,0,None
+PT0483,30,Male,6/22/2024,7/18/2024,Stroke,Survived,No,26,0,None
+PT0484,57,Female,5/1/2024,5/20/2024,COPD Exacerbation,Survived,No,19,0,None
+PT0485,59,Female,5/22/2024,6/11/2024,Sepsis,Survived,Yes,20,0,None
+PT0486,26,Male,4/15/2024,4/20/2024,COPD Exacerbation,Survived,No,5,0,None
+PT0487,67,Male,10/31/2024,11/11/2024,Pneumonia,Survived,No,11,0,UTI
+PT0488,44,Male,12/25/2024,12/27/2024,Sepsis,Survived,No,2,1,None
+PT0489,83,Male,11/12/2024,12/6/2024,COVID-19,Survived,Yes,24,12,None
+PT0490,22,Female,5/2/2024,5/21/2024,COPD Exacerbation,Survived,No,19,0,None
+PT0491,46,Male,1/9/2024,1/15/2024,Stroke,Survived,No,6,0,None
+PT0492,54,Female,9/18/2024,10/4/2024,Sepsis,Died,No,16,0,None
+PT0493,55,Male,3/13/2024,3/31/2024,Trauma,Survived,No,18,0,Pneumonia
+PT0494,25,Female,12/24/2024,12/28/2024,Stroke,Survived,No,4,2,None
+PT0495,82,Female,8/10/2024,8/23/2024,COPD Exacerbation,Survived,No,13,10,None
+PT0496,34,Female,2/10/2024,2/13/2024,COPD Exacerbation,Survived,No,3,0,None
+PT0497,88,Male,7/22/2024,7/24/2024,Pneumonia,Survived,No,2,1,None
+PT0498,62,Male,9/20/2024,10/14/2024,Pneumonia,Survived,No,24,0,None
+PT0499,21,Male,11/23/2024,12/15/2024,MI,Survived,No,22,0,None
+PT0500,53,Female,6/26/2024,7/14/2024,Pneumonia,Survived,Yes,18,0,None
